@@ -1,0 +1,53 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f7fa;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #004080;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+}
+
+.content {
+    max-width: 900px;
+    margin: 30px auto;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 0 20px;
+}
+
+.content img {
+    width: 350px;
+    border-radius: 8px;
+    box-shadow: 0 0 15px rgba(0, 64, 128, 0.3);
+}
+
+.text h2 {
+    color: #004080;
+    margin-bottom: 10px;
+}
+
+.text p {
+    margin-bottom: 15px;
+    font-size: 1.1rem;
+}
+
+footer {
+    text-align: center;
+    padding: 15px 0;
+    background-color: #004080;
+    color: white;
+    margin-top: 40px;
+}
